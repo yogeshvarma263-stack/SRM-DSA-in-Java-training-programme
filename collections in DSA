@@ -1,0 +1,76 @@
+import java.util.*;
+
+public class collections {
+    public static void main(String[] args) {
+        //   ArrayList
+        ArrayList<Integer> a = new ArrayList<>();
+        a.add(0, 5);
+        a.add(10);
+        a.add(20);
+        System.out.println(a.get(2));
+        System.out.println(a.set(1, 30));
+        System.out.println(a.remove(2));
+        System.out.println(a.remove(Integer.valueOf(5)));
+        System.out.println(a.indexOf(30));
+        System.out.println(a.size());
+        System.out.println(a.contains(30));
+        System.out.println(a.isEmpty());
+
+        // linked list
+        LinkedList<Integer> n = new LinkedList<>();
+        n.add(20);
+        n.add(10);
+        System.out.println(n.add(30));
+        n.addFirst(5);
+        System.out.println(n);
+        n.addLast(50);
+        System.out.println(n);
+
+        // vector
+        Vector<Integer> v = new Vector<>();
+        v.add(10);
+        v.add(1, 20);
+        System.out.println(v);
+        System.out.println(v.get(1));
+        v.set(1, 50);
+        System.out.println(v);
+        v.remove(0);
+        System.out.println(v);
+        v.add(40);
+        System.out.println(v);
+        System.out.println(v.capacity());
+
+        // stack
+        Stack<Integer> s = new Stack<>();
+        s.push(50);
+        s.push(60);
+        s.push(80);
+        System.out.println(s);
+        System.out.println(s.peek());
+        System.out.println(s.pop());
+        System.out.println(s.size());
+        System.out.println(s.isEmpty());
+        System.out.println(s.contains(50));
+        System.out.println(s.search(60));
+        System.out.println(s.empty());
+
+
+        // hashset
+        HashSet<Integer> h = new HashSet<>();
+        HashSet<Integer> b = new HashSet<>();
+        h.add(10);
+        h.add(20);
+        h.add(30);
+        h.add(40);
+        b.add(10);
+        b.add(90);
+        System.out.println(h);
+        h.addAll(b);
+        System.out.println(h);
+
+        
+    }
+}
+
+
+
