@@ -1,0 +1,33 @@
+import java.util.Arrays;
+
+public class dsaproblems {
+    public static void main(String[] args) {
+        // counting target element in an array
+        int[] arr = {8,3,5,3,3,3};
+        int target = 3;
+        int count = 0;
+
+        for(int i = 0;i< arr.length;i++  ){
+            if(arr[i] == target){
+                count++;
+            }
+        }
+        System.out.println(count);
+        // using array builtin functions
+        long target1 = Arrays.stream(arr).filter(x -> x==3).count();
+        System.out.println(target1);
+
+        // reverse a string using char
+        char[] s = "hello".toCharArray();
+        int left = 0;
+        int right = s.length-1;
+        while(left < right ) {
+            char  temp = s[left];
+            s[left] = s[right];
+            s[right] = temp;
+            left++;
+            right--;
+        }
+        System.out.println(new String(s));
+    }
+}
